@@ -14,6 +14,7 @@
 | [0035-search-insert-position](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/0056-merge-intervals) |
+| [0066-plus-one](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -111,6 +112,7 @@
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/0066-plus-one) |
 | [0412-fizz-buzz](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/1025-divisor-game) |
