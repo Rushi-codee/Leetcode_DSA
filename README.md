@@ -125,6 +125,7 @@
 | [3345-smallest-divisible-digit-product-i](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -163,6 +164,7 @@
 | [0412-fizz-buzz](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/0412-fizz-buzz) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
@@ -192,6 +194,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/1927-sum-game) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/3501-maximize-active-section-with-trade-ii) |
+| [3894-traffic-signal-color](https://github.com/Rushi-codee/Leetcode_DSA/tree/master/3894-traffic-signal-color) |
 ## Segment Tree
 |  |
 | ------- |
